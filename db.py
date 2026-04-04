@@ -42,3 +42,10 @@ while True:
         # Додавання нового студента
         cursor.execute("INSERT INTO students (name, age, major) VALUES (?, ?, ?)", (name, age, major))
         conn.commit()
+    elif choice == "2":
+        course_name = input("Введіть назву курсу: ")
+        instructor = input("Введіть викладача курсу: ")
+
+        # Додавання нового курсу
+        cursor.execute("INSERT INTO courses (course_name, instructor) VALUES (?, ?)", (course_name, instructor))
+        conn.commit()
